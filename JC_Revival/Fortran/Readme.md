@@ -22,12 +22,14 @@ $$
 $$
 p_n = e^{-\bar n}\frac{\bar n^{\,n}}{n!},\qquad \bar n = |\alpha|^2
 $$
-热态:   
+热态 (Bose-Einstein) :   
 $$
-p_n^{\rm th} = \frac{\bar n^{\,n}}{(\bar n+1)^{n+1}} (Bose-Einstein)
+p_n^{\rm th} = \frac{\bar n^{\,n}}{(\bar n+1)^{n+1}} 
 $$
 
-$t_c = \sqrt{2}/g,  t_R = 2 pi \sqrt{\bar n}/g$
+$t_c = \sqrt{2}/g,  t_R = 2 \pi \sqrt{\bar n}/g$
 
 ## 依赖
+```bash
     sudo apt install -y gfortran python3-numpy python3-matplotlib python3-tk
+```
