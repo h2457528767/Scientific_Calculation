@@ -14,21 +14,6 @@ twolevel/
 
 ---
 
-## `mod_obe.f90`
-
----
-
-## `main.f90`
-
----
-
-## `Makefile`
-
----
-
-## `scripts/plot.py`
-
----
 
 ## 编译与运行
 
