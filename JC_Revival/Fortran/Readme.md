@@ -15,10 +15,19 @@
     scripts/plot.py  4 子图 + 光子数分布
 
 ## 物理
-W(t) = sum_n p_n cos(2 g sqrt(n+1) t)
-相干态: p_n = e^{-nbar} nbar^n / n!   (泊松)
-热态:   p_n = nbar^n / (nbar+1)^{n+1} (Bose-Einstein)
-t_c = sqrt(2)/g,  t_R = 2 pi sqrt(nbar)/g
+$$
+W(t) = \sum_{n=0}^\infty p_n\cos\left(2g\sqrt{n+1}\,t\right),\qquad p_n = |c_n|^2
+$$
+相干态: 
+$$
+p_n = e^{-\bar n}\frac{\bar n^{\,n}}{n!},\qquad \bar n = |\alpha|^2
+$$
+热态:   
+$$
+p_n^{\rm th} = \frac{\bar n^{\,n}}{(\bar n+1)^{n+1}} (Bose-Einstein)
+$$
+
+$t_c = \sqrt{2}/g,  t_R = 2 pi \sqrt{\bar n}/g$
 
 ## 依赖
     sudo apt install -y gfortran python3-numpy python3-matplotlib python3-tk
