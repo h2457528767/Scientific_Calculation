@@ -78,7 +78,7 @@ contains
     t = t + h
   end subroutine rk4_step
 
-  !> 方波驱动下的稳态布居反转（解析解，用于校验）
+  !> 方波驱动下的稳态布居反转（仅用于终端诊断打印）
   pure function w_steady(p) result(w)
     type(obe_params), intent(in) :: p
     real(dp) :: w, s
